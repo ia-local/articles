@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog AGI | Jeux Vidéo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Blog AGI | Jeux Vidéo</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Générateur</a></li>
+                <li><a href="blog.html">Galerie</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="side-menu">
+            <h2>Sous-thèmes</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" data-topic="AGI_et_Creation_de_niveaux_procedurale">Création de niveaux 🎨</a></li>
+                    <li><a href="#" data-topic="AGI_et_Generation_d'histoires">Histoires et quêtes 📜</a></li>
+                    <li><a href="#" data-topic="AGI_et_Creation_de_PNJ">Création de PNJ 🎭</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_IA_des_adversaires">IA des adversaires 🤖</a></li>
+                    <li><a href="#" data-topic="AGI_et_Comportements_adaptatifs_des_PNJ">Comportements PNJ 🧠</a></li>
+                    <li><a href="#" data-topic="AGI_et_Tests_de_jeux_automatises">Tests de jeux 🎲</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_Rendu_en_temps_reel">Rendu en temps réel 🖼️</a></li>
+                    <li><a href="#" data-topic="AGI_et_Physique_realiste">Physique réaliste 💥</a></li>
+                    <li><a href="#" data-topic="AGI_et_Environnements_interactifs">Environnements interactifs 🏞️</a></li>
+                    
+                    <li><a href="#" data-topic="AGI_et_Personnalisation_de_l'experience">Personnalisation 🎯</a></li>
+                    <li><a href="#" data-topic="AGI_et_Optimisation_du_developpement">Optimisation ⚙️</a></li>
+                    <li><a href="#" data-topic="AGI_et_Analyse_des_donnees_jeux_video">Analyse de données 📈</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            <section id="content-section">
+                <h2 id="article-title"></h2>
+                <div class="image-and-content">
+                    <div class="imageTopic" id="imageTopic"></div>
+                    <div id="resultatsTopic">
+                        <p>Sélectionnez un sous-thème dans le menu de gauche pour générer un article.</p>
+                    </div>
+                </div>
+                <div class="controls hidden">
+                    <button class="regenerate-title">Régénérer le titre</button>
+                    <button class="regenerate-image">Régénérer l'image</button>
+                    <button class="regenerate-content">Régénérer l'article</button>
+                    <button class="save-content">Enregistrer</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2024 - Blog AGI Caen</p>
+    </footer>
+
+    <script src="btn-blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog AGI | Pixel Art</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Blog AGI | Pixel Art</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Générateur</a></li>
+                <li><a href="blog.html">Galerie</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="side-menu">
+            <h2>Sous-thèmes</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" data-topic="AGI_et_generation_de_sprites_pixel_art">Génération de sprites 🖼️</a></li>
+                    <li><a href="#" data-topic="AGI_et_creation_d'environnements_pixel_art">Création d'environnements 🏞️</a></li>
+                    <li><a href="#" data-topic="AGI_et_adaptation_de_styles_pixel_art">Adaptation de styles 🎨</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_animations_procedurales">Animations procédurales 🏃</a></li>
+                    <li><a href="#" data-topic="AGI_et_generation_de_cinematiques">Génération de cinématiques 🎬</a></li>
+                    <li><a href="#" data-topic="AGI_et_frame_by_frame">Frame-by-frame 🎞️</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_creation_de_niveaux_pixel_art">Création de niveaux 🗺️</a></li>
+                    <li><a href="#" data-topic="AGI_et_PNJ_intelligents_pixel_art">PNJ intelligents 🤖</a></li>
+                    <li><a href="#" data-topic="AGI_et_developpement_de_jeux_entiers">Développement de jeux 🎮</a></li>
+                    
+                    <li><a href="#" data-topic="AGI_et_upscaling_pixel_art">Upscaling et vectorisation 🔍</a></li>
+                    <li><a href="#" data-topic="AGI_et_colorisation_de_palettes">Colorisation de palettes 🌈</a></li>
+                    <li><a href="#" data-topic="AGI_et_aide_conception_jeux">Aide à la conception ⚙️</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            <section id="content-section">
+                <h2 id="article-title"></h2>
+                <div class="image-and-content">
+                    <div class="imageTopic" id="imageTopic"></div>
+                    <div id="resultatsTopic">
+                        <p>Sélectionnez un sous-thème dans le menu de gauche pour générer un article.</p>
+                    </div>
+                </div>
+                <div class="controls hidden">
+                    <button class="regenerate-title">Régénérer le titre</button>
+                    <button class="regenerate-image">Régénérer l'image</button>
+                    <button class="regenerate-content">Régénérer l'article</button>
+                    <button class="save-content">Enregistrer</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2024 - Blog AGI Caen</p>
+    </footer>
+
+    <script src="btn-blog.js"></script>
+</body>
+</html>

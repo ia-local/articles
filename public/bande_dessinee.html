@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog AGI | Bande Dessinée</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Blog AGI | Bande Dessinée</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Générateur</a></li>
+                <li><a href="blog.html">Galerie</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="side-menu">
+            <h2>Sous-thèmes</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" data-topic="AGI_et_generation_de_planches_BD">Génération de planches 🖼️</a></li>
+                    <li><a href="#" data-topic="AGI_et_conception_de_personnages_BD">Conception de personnages 🎭</a></li>
+                    <li><a href="#" data-topic="AGI_et_colorisation_automatique">Colorisation automatisée 🎨</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_creation_de_scripts_BD">Création de scripts 📝</a></li>
+                    <li><a href="#" data-topic="AGI_et_structuration_des_bulles_BD">Structuration des bulles 🗨️</a></li>
+                    <li><a href="#" data-topic="AGI_et_BD_comme_co-auteur">L'AGI comme co-auteur 🤖</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_traduction_de_bulles">Traduction de bulles 🗣️</a></li>
+                    <li><a href="#" data-topic="AGI_et_adaptations_numeriques_BD">Adaptations numériques 💻</a></li>
+                    <li><a href="#" data-topic="AGI_et_curation_de_webcomics">Curation de webcomics 📚</a></li>
+
+                    <li><a href="#" data-topic="AGI_et_style_artistique_BD">Style artistique 🖌️</a></li>
+                    <li><a href="#" data-topic="AGI_et_generative_storytelling">Générative storytelling 📖</a></li>
+                    <li><a href="#" data-topic="AGI_et_droits_d'auteur_BD">Droits d'auteur ⚖️</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            <section id="content-section">
+                <h2 id="article-title"></h2>
+                <div class="image-and-content">
+                    <div class="imageTopic" id="imageTopic"></div>
+                    <div id="resultatsTopic">
+                        <p>Sélectionnez un sous-thème dans le menu de gauche pour générer un article.</p>
+                    </div>
+                </div>
+                <div class="controls hidden">
+                    <button class="regenerate-title">Régénérer le titre</button>
+                    <button class="regenerate-image">Régénérer l'image</button>
+                    <button class="regenerate-content">Régénérer l'article</button>
+                    <button class="save-content">Enregistrer</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2024 - Blog AGI Caen</p>
+    </footer>
+
+    <script src="btn-blog.js"></script>
+</body>
+</html>
